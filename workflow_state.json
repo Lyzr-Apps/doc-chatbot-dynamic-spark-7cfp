@@ -1,0 +1,11 @@
+{
+  "agents": [
+    {
+      "name": "DocuChat Agent",
+      "agent_id": "699c278ce413c889bdd195f9",
+      "type": "single",
+      "has_knowledge_base": true,
+      "rag_id": "699c2779e9e49857cb77dd08"
+    }
+  ]
+}

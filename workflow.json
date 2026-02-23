@@ -1,0 +1,37 @@
+{
+  "workflow": {
+    "nodes": [
+      {
+        "id": "input_node",
+        "type": "Input",
+        "label": "User Query",
+        "nodeCategory": "input"
+      },
+      {
+        "id": "docuchat_agent",
+        "type": "Agent",
+        "label": "DocuChat Agent",
+        "nodeCategory": "agent",
+        "agent_id": "699c278ce413c889bdd195f9",
+        "has_knowledge_base": true,
+        "rag_id": "699c2779e9e49857cb77dd08"
+      },
+      {
+        "id": "output_node",
+        "type": "Output",
+        "label": "Chat Response",
+        "nodeCategory": "end"
+      }
+    ],
+    "edges": [
+      {
+        "source": "input_node",
+        "target": "docuchat_agent"
+      },
+      {
+        "source": "docuchat_agent",
+        "target": "output_node"
+      }
+    ]
+  }
+}

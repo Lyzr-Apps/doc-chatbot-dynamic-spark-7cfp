@@ -1,0 +1,28 @@
+{
+  "agent_name": "DocuChat Agent",
+  "agent_id": "699c278ce413c889bdd195f9",
+  "description": "Conversational Q&A agent that answers user queries by searching the vector knowledge base built from ingested documents. Asks clarifying questions when user queries are ambiguous, vague, or could match multiple document contexts before providing a final, cited answer. Maintains conversation memory for multi-turn interactions.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "answer": "string",
+    "sources": [
+      "string"
+    ],
+    "is_clarification": "boolean",
+    "suggested_followups": [
+      "string"
+    ]
+  },
+  "example_response": {
+    "answer": "The main answer text with citations",
+    "sources": [
+      "sample string"
+    ],
+    "is_clarification": false,
+    "suggested_followups": [
+      "sample string"
+    ]
+  }
+}
